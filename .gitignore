@@ -38,3 +38,16 @@ out/
 
 ### application-private.properties 파일 무시 #####
 src/main/resources/application-private.properties
+
+# Local credentials and generated development files
+.env
+.env.*
+!.env.example
+.idea/
+**/build/
+**/target/
+**/.gradle/
+config/users.properties
+**/src/main/resources/users.properties
+**/application-private.properties
+**/setting.properties
