@@ -35,3 +35,16 @@ out/
 
 ### VS Code ###
 .vscode/
+
+# Local credentials and generated development files
+.env
+.env.*
+!.env.example
+.idea/
+**/build/
+**/target/
+**/.gradle/
+config/users.properties
+**/src/main/resources/users.properties
+**/application-private.properties
+**/setting.properties
